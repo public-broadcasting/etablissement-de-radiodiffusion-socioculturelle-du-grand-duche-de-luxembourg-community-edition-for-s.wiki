@@ -146,6 +146,6 @@ You will notice that you now have an additional music service to choose from.
 
 ---
 
-This project is not affiliated with the <a href="https://www.100komma7.lu/">ERSL</a> (Établissement de Radiodiffusion Socioculturelle du Grand-Duché de Luxembourg) or <a href="https://www.sonos.com/">Sonos</a>.
+This project is not affiliated with the <a href="https://www.100komma7.lu/gouvernance">ERSL</a> (Établissement de Radiodiffusion Socioculturelle du Grand-Duché de Luxembourg) or <a href="https://www.sonos.com/">Sonos</a>.
 
 All mentioned trademarks are the property of their respective owners.
