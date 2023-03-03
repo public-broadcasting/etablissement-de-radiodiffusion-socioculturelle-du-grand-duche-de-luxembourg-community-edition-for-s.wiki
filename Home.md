@@ -40,8 +40,8 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 &nbsp;&nbsp; 3.2 Service Name (leave blank to erase): Enter `ERSL (Community Edition)`<br>
 &nbsp;&nbsp; ℹ️ You can also specify a name of your choice.
 
-&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/lu_LU/` for Luxembourgish
-&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/de_LU/` for German
+&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/lu_LU/` for Luxembourgish<br>
+&nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/de_LU/` for German<br>
 &nbsp;&nbsp; 3.3 Secure Endpoint URL: Enter `https://smapi.streamurl.link/public-broadcasting/fr_LU/` for French
 
 &nbsp;&nbsp; 3.4 Polling interval (seconds): Enter `300`
@@ -50,8 +50,8 @@ http://`192.168.0.156`:1400/customsd (Replace the IP Address shown here.)
 
 &nbsp;&nbsp; 3.6a Strings table (optional) - Version: Enter `1`<br>
 &nbsp;&nbsp; ⚠️ After an update, this number must be increased. (May differ from screenshot.)<br>
-&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/lu_LU/manifest1.json` for Luxembourgish
-&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/de_LU/manifest1.json` for German
+&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/lu_LU/manifest1.json` for Luxembourgish<br>
+&nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/de_LU/manifest1.json` for German<br>
 &nbsp;&nbsp; 3.6b Strings table (optional) - Uri: Enter `https://smapi.streamurl.link/public-broadcasting/fr_LU/manifest1.json` for French
 
 
